@@ -1,0 +1,254 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charulatha's Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg,#ff9a9e,#fad0c4,#a18cd1,#84fab0,#8fd3f4);
+    background-size:400% 400%;
+    animation:gradientBG 12s ease infinite;
+    color:#333;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:85%;
+    max-width:1000px;
+    margin:30px auto;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:50px;
+    color:#e91e63;
+}
+
+.header h3{
+    color:#666;
+    margin-top:10px;
+}
+
+.profile{
+    text-align:center;
+    margin:25px 0;
+}
+
+.profile img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    border:6px solid white;
+    object-fit:cover;
+    box-shadow:0 0 25px #e91e63;
+    transition:0.5s;
+}
+
+.profile img:hover{
+    transform:scale(1.08);
+}
+
+h2{
+    color:#e91e63;
+    margin-top:25px;
+    margin-bottom:10px;
+    border-bottom:2px solid #e91e63;
+    display:inline-block;
+}
+
+p,li{
+    font-size:18px;
+    line-height:1.8;
+}
+
+ul{
+    margin-left:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table,th,td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#e91e63;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    text-align:center;
+}
+
+a{
+    color:#e91e63;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+a:hover{
+    color:#ff4081;
+}
+
+form{
+    background:#f8f8f8;
+    padding:20px;
+    border-radius:15px;
+    margin-top:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+input[type=text],
+input[type=email],
+input[type=tel]{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+input[type=submit],
+input[type=reset]{
+    background:#e91e63;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:10px;
+    margin-right:10px;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover{
+    background:#c2185b;
+}
+
+footer{
+    text-align:center;
+    margin-top:25px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>CHARULATHA</h1>
+        <h3>BCA Student | Aspiring Web Developer</h3>
+        <hr>
+    </div>
+
+    <div class="profile">
+        <img src="img.png"alt="My image" width="300">
+    </div>
+
+    <h2>👩 About Me</h2>
+    <p>
+        Hello! I am Charulatha, a BCA student with a passion for learning
+        web development and technology. I enjoy exploring new skills and
+        improving my knowledge every day.
+    </p>
+
+    <h2>📍 Location</h2>
+    <p>
+        <a href="https://maps.app.goo.gl/DkENkKR28J6GtdDV7" target="_blank">
+            View on Google Maps
+        </a>
+    </p>
+
+    <h2>🎓 Education</h2>
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Institution</th>
+        </tr>
+        <tr>
+            <td>BCA</td>
+            <td>Islamiah Women's Arts and Science College</td>
+        </tr>
+    </table>
+
+    <h2>💻 Technical Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>MS Office</li>
+    </ul>
+
+    <h2>🌟 Extra Activities</h2>
+    <ul>
+        <li>Practicing English Communication Skills</li>
+        <li>Attending Seminars and Workshops</li>
+        <li>Learning UI/UX Concepts</li>
+        <li>Exploring New Technologies</li>
+    </ul>
+
+    <h2>🔗 LinkedIn Profile</h2>
+    <p>
+        <a href="https://www.linkedin.com/in/charulatha-siva-956822325" target="_blank">
+            Visit My LinkedIn Profile
+        </a>
+    </p>
+
+    <h2>📞 Contact</h2>
+    <p><b>Email:</b> charulathasiva97@gmail.com</p>
+    <p><b>Phone:</b> +91 XXXXXXXXXX</p>
+
+    <form>
+        <label><b>Name:</b></label><br>
+        <input type="text" required><br><br>
+
+        <label><b>Email ID:</b></label><br>
+        <input type="email" required><br><br>
+
+        <label><b>Phone Number:</b></label><br>
+        <input type="tel" required><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear">
+    </form>
+
+    <footer>
+        <hr><br>
+        <p>© 2026 Charulatha. All Rights Reserved.</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
+```
